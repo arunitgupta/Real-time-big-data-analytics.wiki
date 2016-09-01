@@ -15,8 +15,11 @@ Hi How are you. I am good, fine thank you. This is Arunit Gupta. Arunit works an
 **Output:**
 
 (Arunit works and study in UMKC.,1)
+
 (Hi How are you.,1)
+
 (I am good, fine thank you.,1)
+
 (This is Arunit Gupta.,1)
 
 Number of Sentences :4
