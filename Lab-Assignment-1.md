@@ -1,10 +1,10 @@
-                                      **CS5543 Real-Time Big Data Analytics**
+                                      # **CS5543 Real-Time Big Data Analytics**
                                                  
-                                                 LAB ASSIGNMENT #1
+                                                 # LAB ASSIGNMENT #1
 
 
 
-## **Spark Programming**: Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.
+## ## **Spark Programming**: Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.
 
 Working: Used Scala programming by applying Map Reduce tasks. Delimiter used was fullstop(.) and Sentences were sorted based on first letter of the word. 
 
