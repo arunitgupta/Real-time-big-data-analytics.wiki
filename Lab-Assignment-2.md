@@ -18,6 +18,8 @@ There are many **Action functions**: reduce(), collect(), count(), saveAsTextFil
 
 ### Map Reduce for Actions and Transformation
 ![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/mapreduce1.JPG)
+
+
 **Map Reduce for join() Transformation**
 ![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/mapreduce.JPG)
 
