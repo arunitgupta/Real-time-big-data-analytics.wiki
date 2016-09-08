@@ -5,14 +5,17 @@
 
 ## # Transformation: 
 Transformations represent references.
-There are many **Transformation functions**: map(), filter(), flatmap(), union(), Intersection(), distinct(), groupByKey(), join(), cogroup(), repartition().
+There are many Transformation functions: map(), filter(), flatmap(), union(), Intersection(), distinct(), groupByKey(), join(), cogroup(), repartition().
 
 ## # Action: 
 Action represent values.
 There are many **Action functions**: reduce(), collect(), count(), saveAsTextFile(), countByKey(), foreach()
  
-Actions used:collect(), count()
-Transformation used: map(), flatmap()
+
+**Actions used**:collect(), count()
+
+**Transformation used**: map(), flatmap()
+
 ### Map Reduce for Actions and Transformation
 ![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/mapreduce1.JPG)
 Map Reduce for join() Transformation
