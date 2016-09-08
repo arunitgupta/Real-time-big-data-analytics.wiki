@@ -36,9 +36,9 @@ Map Reduce for join() Transformation
 
 
 ### Second Map Reduce Program for Transformation
-![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/trans5.PNG)
+![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/trans5.JPG)
 ### Output for Actions
-![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/trans6.PNG)
-![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/trans7.PNG)
+![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/trans6.JPG)
+![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%202/Documentation/Images/trans7.JPG)
 
-***************************************************** END**********************************************************
+********************************************** END***************************************************
