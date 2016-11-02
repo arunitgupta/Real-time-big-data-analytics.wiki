@@ -34,4 +34,4 @@ Java -cp KafkaProducer SimpleProducer
 
 **Panapto Video Creation**
 
-![](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=88b3c5ce-38f6-43d8-86e5-8eebba189980)
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=88b3c5ce-38f6-43d8-86e5-8eebba189980
