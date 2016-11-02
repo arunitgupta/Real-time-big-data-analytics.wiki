@@ -22,8 +22,8 @@ Sample1.mkv Video
 **Output:**
 
 Commands
-java -cp <jarname> <filename>
-Java -cp KafkaProducer SimpleProducer
+java -cp <jarname> <filename> TopicName VideoName
+Java -cp KafkaProducer SimpleProducer Arunitest6 sample1.mkv
 
 **Mainframes Created**
 
