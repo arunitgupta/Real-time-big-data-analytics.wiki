@@ -1,7 +1,6 @@
 **# # LAB ASSIGNMENT 10**
 
-Arunit Gupta
-Marmik Patel
+_### Arunit Gupta, Marmik Patel_
 
 Development of a Distributed/Real-Time Image (or Audio or Video) Classification Application related to your project following the similar workflow shown in Tutorial 10.
 
@@ -23,7 +22,7 @@ Output: Storm Topology and MongoDb data stored in MLAB.
 ![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%2010%20-%20Full%20Workflow%20Cancer%20Data%20Cells/Documentation/Class%201/brain1.png)
 
 ### Class 2- Breast Cancer
-https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%2010%20-%20Full%20Workflow%20Cancer%20Data%20Cells/Documentation/Class%202/breast1.png
+![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%2010%20-%20Full%20Workflow%20Cancer%20Data%20Cells/Documentation/Class%202/breast1.png)
 
 ### Class 3- Lung Cancer
 ![](https://github.com/arunitgupta/Real-time-big-data-analytics/blob/master/Lab%2010%20-%20Full%20Workflow%20Cancer%20Data%20Cells/Documentation/Class%203/Lung1.png)
